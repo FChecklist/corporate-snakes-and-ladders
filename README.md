@@ -10,6 +10,7 @@ A separate product, built as a one-time copy of another game's source and then r
 
 - Product and build specification (the game rules, prizes, fairness and build plan): `docs/SPEC.md`
 - Running it on this laptop: `docs/RUNNING.md`
+- Testing history, 18 Oct to 17 Dec 2026 (test and CI record): `docs/TESTING-HISTORY.md`
 - Cloudflare config for a NEW project `corporate-snakes-and-ladders` and D1 database `corporate-snakes-and-ladders`: `pages/wrangler.toml`, `apps/edge/wrangler.toml` (the database id is in `pages/wrangler.toml`; `apps/edge/wrangler.toml` keeps a placeholder)
 
 Layout: `packages/shared` (pricing and shared helpers), `packages/beacon` (random beacon, engine, phone runtime), `packages/billing`, `apps/edge` (Worker API), `apps/web/public` (all pages), `apps/cron`, `pages/` (Pages build and functions), `tools/sim2` (simulation harness).
